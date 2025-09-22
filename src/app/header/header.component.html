@@ -1,0 +1,57 @@
+<nav class="navbar navbar-expand-lg navbar-light bg-light shadow-sm sticky-top">
+    <div class="container">
+      
+      <!-- Logo -->
+      <a class="navbar-brand fw-bold text-primary" href="#">ShopMate</a>
+      
+      <!-- Toggler for mobile -->
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+  
+      <!-- Navbar content -->
+      <div class="collapse navbar-collapse" id="navbarContent">
+        
+        <!-- Links -->
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link active" [routerLink]="['/home']">Home</a></li>
+          <li class="nav-item"><a class="nav-link" [routerLink]="['/shop']">Shop</a></li>
+          <!-- <li class="nav-item"><a class="nav-link" href="#">Deals</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Contact</a></li> -->
+        </ul>
+  
+        <!-- Search bar -->
+        <!-- <form class="d-flex me-3">
+          <input class="form-control me-2" type="search" placeholder="Search products..." aria-label="Search">
+          <button class="btn btn-outline-primary" type="submit">Search</button>
+        </form> -->
+  
+        <!-- Icons -->
+        <div class="d-flex align-items-center">
+          <!-- Cart Icon -->
+          <a class="btn btn-outline-secondary me-2 position-relative">
+            <i class="bi bi-cart"></i>
+            <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">
+              {{incartNumber}}
+            </span>
+          </a>
+          
+           <a class="btn btn-outline-primary" (click)="onLogOut()" >LogOut</a>
+
+          <!-- User Icon -->
+          <!-- <div class="dropdown">
+            <a href="#" class="btn btn-outline-secondary dropdown-toggle" data-bs-toggle="dropdown">
+              <i class="bi bi-person"></i>
+            </a>
+            <ul class="dropdown-menu dropdown-menu-end">
+              <li><a class="dropdown-item" href="#">Login</a></li>
+              <li><a class="dropdown-item" href="#">Register</a></li>
+              <li><hr class="dropdown-divider"></li>
+              <li><a class="dropdown-item" href="#">My Account</a></li>
+            </ul>
+          </div> -->
+        </div>
+      </div>
+    </div>
+  </nav>
+  

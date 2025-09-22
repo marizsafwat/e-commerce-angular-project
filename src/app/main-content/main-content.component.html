@@ -1,0 +1,25 @@
+<section class="py-5 bg-light">
+    <router-outlet></router-outlet>
+  <div class="container">
+    <h2 class="mb-4 text-center fw-bold">Featured Products</h2>
+    <button (click)="onCreateShop()" class="btn btn-primary" [disabled]="!emptyProducts">create shop</button>
+    <br>
+    <br>
+    <div class="row g-4">
+      <div class="col-sm-6 col-md-4 col-lg-4" *ngFor="let product of products">
+        <div class="card h-100 shadow-sm">
+          <img [src]="product.imageUrl" class="card-img-top" [alt]="product.title">
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">{{ product.title }}</h5>
+            <p class="card-text text-muted mb-2">{{ product.description }}</p>
+            <div class="mt-auto">
+              <p class="fw-bold text-primary mb-2">${{ product.price }}</p>
+              <a [routerLink]="['/shop', product.id]" class="btn btn-outline-success w-100 mb-2">More Details</a>
+              <!-- <a href="#" class="btn btn-outline-primary w-100">Add to Cart</a> -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
